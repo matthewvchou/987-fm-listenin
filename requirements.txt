@@ -1,0 +1,6 @@
+flask
+flask-httpauth
+python-dotenv
+requests
+gunicorn
+gevent
